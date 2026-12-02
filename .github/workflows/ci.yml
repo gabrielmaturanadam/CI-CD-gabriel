@@ -34,7 +34,6 @@ jobs:
       - name: Corre Tests unitarios
         run: npm run test:unit
 
-
 integration:
   needs: quality
   runs-on: ubuntu-latest
